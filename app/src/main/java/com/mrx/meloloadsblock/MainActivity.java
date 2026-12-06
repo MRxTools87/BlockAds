@@ -253,7 +253,7 @@ public class MainActivity extends Activity {
             );
 
             paint.setShadowLayer(
-                    dp(5 + intensity * 20),
+                    dp(Math.round(5 + intensity * 20)),
                     0,
                     0,
                     glow
