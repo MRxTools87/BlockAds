@@ -255,9 +255,7 @@ public class AdBlockVpnService extends VpnService {
             "googleapis.com",
             "googletagservices.com",
             "q",
-            "v19-ml.melolostatic.com",
             "p16-common-sign.tiktokcdn.com",
-            "v16-ml.melolostatic.com",
             "lf-fizzo-cdn.fizzo.org",
             "fizzo.org",
             
