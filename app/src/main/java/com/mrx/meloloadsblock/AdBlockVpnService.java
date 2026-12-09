@@ -228,6 +228,27 @@ public class AdBlockVpnService extends VpnService {
             "i18n-pglstatp.com",
             "sf16-static.i18n-pglstatp.com",
             
+            // Newdomain
+            "share-sg.isnssdk.com",
+            "p16-novel-sg.ibyteimg.com",
+            "tnc16-alisg.isnssdk.com",
+            "p19-novel-sg.ibyteimg.com",
+            "u1gdzm-launches.appsflyersdk.com",
+            "mssdk-s.byteintl.com",
+            "log16-normal-alisg.tiktokv.com",
+            "imasdk.googleapis.com",
+            "manifest.googlevideo.com",
+            "www.gstatic.com",
+            "fonts.gstatic.com",
+            "i.isnssdk.com",
+            "mon.isnssdk.com",
+            "p16-novel-sg.ibyteimg.com",
+            "isnssdk.com",
+            "ibyteimg.com",
+            "appsflyersdk.com",
+            "byteintl.com",
+            "tiktokv.com",
+            
             // Alternatif jaringan iklan
             "doubleverify.com",
             "applvn.com",
