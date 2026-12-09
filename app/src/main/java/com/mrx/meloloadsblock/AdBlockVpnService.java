@@ -248,6 +248,18 @@ public class AdBlockVpnService extends VpnService {
             "appsflyersdk.com",
             "byteintl.com",
             "tiktokv.com",
+            "byteintlapi.com",
+            "firebaselogging.googleapis.com",
+            "www.googletagservices.com",
+            "fonts.googleapis.com",
+            "googleapis.com",
+            "googletagservices.com",
+            "q",
+            "v19-ml.melolostatic.com",
+            "p16-common-sign.tiktokcdn.com",
+            "v16-ml.melolostatic.com",
+            "lf-fizzo-cdn.fizzo.org",
+            "fizzo.org",
             
             // Alternatif jaringan iklan
             "doubleverify.com",
